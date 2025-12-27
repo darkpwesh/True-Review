@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>TrueReview</title>
+    <link href="dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.0.0/fonts/remixicon.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/index.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="site-header shadow-sm">
+        <nav class="navbar navbar-expand-lg navbar-light bg-light">
+            <div class="container">
+                <a class="navbar-brand d-flex align-items-center gap-2 fw-bold" href="#">
+                    <i class="ri-flight-takeoff-fill logo-mark"></i>
+                    True<span style="color:green">Review</span>
+                </a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMain"
+                    aria-controls="navMain" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="navMain">
+                    <ul class="navbar-nav ms-3 me-auto">
+                        <li class="nav-item"><a class="nav-link" href="#">Write a review</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#">Categories</a></li>
+                        <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+                    </ul>
+
+                    <div class="d-flex gap-2">
+                        <a class="btn btn-outline-secondary btn-sm" href="#">For businesses</a>
+                        <a class="btn btn-link text-dark peter1" href="signup.html">Sign up</a>
+                        <a class="btn btn-link text-dark peter1" href="#">Sign in</a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero position-relative overflow-hidden">
+        <div class="shape shape-yellow"></div>
+        <div class="shape shape-orange"></div>
+        <div class="shape shape-green"></div>
+
+        <div class="container position-relative z-1 py-5">
+            <div class="row align-items-center gy-4">
+                <div class="col-lg-7">
+                    <h1 class="hero-title">Find a company you can trust</h1>
+                    <p class="hero-sub">Discover, read and write reviews — helping millions make the right choice.</p>
+
+                    <!-- Search -->
+                    <div class="search-box w-100">
+                        <form class="row g-2 align-items-center">
+                            <div class="col-12 col-md-7">
+                                <input class="form-control" type="search"
+                                    placeholder="Search company, product or service" aria-label="search">
+                            </div>
+                            <div class="col-12 col-md-3">
+                                <select class="form-select">
+                                    <option selected>All categories</option>
+                                    <option>Travel</option>
+                                    <option>Banking</option>
+                                    <option>Electronics</option>
+                                </select>
+                            </div>
+                            <div class="col-12 col-md-2 d-grid">
+                                <button type="submit" class="btn btn-success custom-btn">Search</button>
+                            </div>
+                        </form>
+
+                        <div class="d-flex flex-wrap mt-2">
+                            <a href="bank.html"><span class="category-chip"><i class="ri-bank-line"></i> Bank</span></a>
+                            <a href="Travel.html"><span class="category-chip"><i class="ri-plane-line"></i>
+                                    Travel Agency</span></a>
+                            <a href=""> <span class="category-chip"><i
+                                        class="ri-shopping-bag-line"></i>Clothing</span></a>
+                            <a href=""> <span class="category-chip"><i class="ri-hotel-line"></i> Hotels</span></a>
+
+                            <a href="#"><span class="category-chip"><i class="ri-shield-line"></i> Insurance
+                                    Agency</span></a>
+                            <a href="#"><span class="category-chip"><i class="ri-home-4-line"></i> Bedroom Furniture
+                                    Store</span></a>
+                            <a href="#"><span class="category-chip"><i class="ri-run-line"></i> Activewear
+                                    Store</span></a>
+                            <a href="#"><span class="category-chip"><i class="ri-women-line"></i> Women's Clothing
+                                    Store</span></a>
+                            <a href="#"><span class="category-chip"><i class="ri-men-line"></i> Men's Clothing
+                                    Store</span></a>
+                            <a href="#"><span class="category-chip"><i class="ri-bike-line"></i> Bicycle
+                                    Store</span></a>
+                            <a href="#"><span class="category-chip"><i class="ri-football-line"></i> Shoe
+                                    Store</span></a>
+                            <a href="#"><span class="category-chip"><i class="ri-hand-coin-line"></i> Mortgage
+                                    Broker</span></a>
+                            <a href="#"><span class="category-chip"><i class="ri-blender-line"></i> Appliance
+                                    Store</span></a>
+                            <a href="#"><span class="category-chip"><i class="ri-magic-line"></i> Cosmetics
+                                    Store</span></a>
+                            <a href="#"><span class="category-chip"><i class="ri-plant-line"></i> Garden
+                                    Center</span></a>
+                            <a href="#"><span class="category-chip"><i class="ri-flight-takeoff-line"></i> Travel
+                                    Agency</span></a>
+
+                        </div>
+                    </div>
+
+                    <div class="mt-3 business-cta d-flex justify-content-between align-items-center flex-wrap">
+                        <div>
+                            <strong>Looking to grow your business?</strong>
+                            <div class="small text-muted">Strengthen your reputation with reviews on TrueReview.</div>
+                        </div>
+                        <a class="btn btn-link btn-sm text-success" href="#">Get started</a>
+                    </div>
+                </div>
+
+                <div class="col-lg-5">
+                    <div class="row g-3">
+                        <div class="col-12">
+                            <div class="company-card d-flex justify-content-between align-items-center">
+                                <div>
+                                    <div class="text-muted small">Best in Bank</div>
+                                    <div class="fw-bold">Access Bank <span class="small text-muted">4.7 (5,159)</span>
+                                    </div>
+                                </div>
+                                <button class="btn btn-outline-secondary btn-sm">See more</button>
+                            </div>
+                        </div>
+
+                        <div class="col-12">
+                            <div class="company-card d-flex justify-content-between align-items-center">
+                                <div>
+                                    <div class="text-muted small">Best in Travel Insurance</div>
+                                    <div class="fw-bold">AXA Mansard Insurance <span class="small text-muted">4.9
+                                            (40,400)</span></div>
+                                </div>
+                                <button class="btn btn-outline-secondary btn-sm">See more</button>
+                            </div>
+                        </div>
+
+                        <div class="col-12">
+                            <img src="https://via.placeholder.com/600x220?text=Trust+Report+image" alt="report"
+                                class="img-fluid rounded">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- RECENT REVIEWS -->
+    <main class="container my-5">
+        <div class="row">
+            <div class="col-lg-8">
+                <h4 class="mb-3">Recent reviews</h4>
+                <div class="review-feed">
+                    <article class="review d-flex gap-3 mb-3">
+                        <img src="https://via.placeholder.com/56" class="rounded" alt="avatar">
+                        <div>
+                            <div class="d-flex justify-content-between">
+                                <strong>Abhilash P</strong>
+                                <span class="text-muted small">2 days ago</span>
+                            </div>
+                            <div class="small text-muted">energy-for-life.de</div>
+                            <p class="mb-0 mt-1">I was in the market looking for PV system installation. After talking
+                                to around 8
+                                companies, I was able to narrow down...</p>
+                        </div>
+                    </article>
+
+                    <article class="review d-flex gap-3">
+                        <img src="https://via.placeholder.com/56" class="rounded" alt="avatar">
+                        <div>
+                            <div class="d-flex justify-content-between">
+                                <strong>Chris Gray</strong>
+                                <span class="text-muted small">3 days ago</span>
+                            </div>
+                            <div class="small text-muted">Turo</div>
+                            <p class="mb-0 mt-1">Worst experience ever!! We provided all info and were in "contact" with
+                                the people providing their car...</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+
+            <aside class="col-lg-4">
+                <div class="card mb-3">
+                    <div class="card-body">
+                        <h6 class="card-title">What are you looking for?</h6>
+                        <div class="d-flex flex-wrap">
+                            <a class="btn btn-outline-secondary btn-sm m-1" href="#">Bank</a>
+                            <a class="btn btn-outline-secondary btn-sm m-1" href="#">Car Dealer</a>
+                            <a class="btn btn-outline-secondary btn-sm m-1" href="#">Furniture</a>
+                            <a class="btn btn-outline-secondary btn-sm m-1" href="#">Travel Insurance Company</a>
+                            <a class="btn btn-outline-secondary btn-sm m-1" href="#">Furniture Store</a>
+                            <a class="btn btn-outline-secondary btn-sm m-1" href="#">Jewelry Store</a>
+                            <a class="btn btn-outline-secondary btn-sm m-1" href="#">Clothing Store</a>
+                            <a class="btn btn-outline-secondary btn-sm m-1" href="#">Electronics & Technology</a>
+                            <a class="btn btn-outline-secondary btn-sm m-1" href="#">Fitness and Nutrition Service</a>
+                            <a class="btn btn-outline-secondary btn-sm m-1" href="#">Pet Store</a>
+                            <a class="btn btn-outline-secondary btn-sm m-1" href="#">Energy Supplier</a>
+                            <a class="btn btn-outline-secondary btn-sm m-1" href="#">Real Estate Agents</a>
+                            <a class="btn btn-outline-secondary btn-sm m-1" href="#">Insurance Agency</a>
+                            <a class="btn btn-outline-secondary btn-sm m-1" href="#">Bedroom Furniture Store</a>
+                            <a class="btn btn-outline-secondary btn-sm m-1" href="#">Activewear Store</a>
+                            <a class="btn btn-outline-secondary btn-sm m-1" href="#">Women's Clothing Store</a>
+                            <a class="btn btn-outline-secondary btn-sm m-1" href="#">Men's Clothing Store</a>
+                            <a class="btn btn-outline-secondary btn-sm m-1" href="#">Bicycle Store</a>
+                            <a class="btn btn-outline-secondary btn-sm m-1" href="#">Shoe Store</a>
+                            <a class="btn btn-outline-secondary btn-sm m-1" href="#">Mortgage Broker</a>
+                            <a class="btn btn-outline-secondary btn-sm m-1" href="#">Appliance Store</a>
+                            <a class="btn btn-outline-secondary btn-sm m-1" href="#">Cosmetics Store</a>
+                            <a class="btn btn-outline-secondary btn-sm m-1" href="#">Garden Center</a>
+                            <a class="btn btn-outline-secondary btn-sm m-1" href="Travel.html">Travel Agency</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card business-cta">
+                    <div class="card-body">
+                        <h6 class="mb-1">We're TrueReview</h6>
+                        <p class="small text-muted mb-2">We’re a review platform that’s open to everyone. Our vision is
+                            to become the universal symbol of trust.</p>
+                        <a class="btn btn-link btn-sm text-success" href="#">What we do</a>
+                    </div>
+                </div>
+            </aside>
+        </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="py-4 border-top bg-light">
+        <div class="container text-center small text-muted">
+            © 2025 TrueReview · Not affiliated with Trustpilot.
+        </div>
+    </footer>
+
+    <script src="dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title> Blog</title>
+    <link href="dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.0.0/fonts/remixicon.css" rel="stylesheet">
+    <link rel="stylesheet" href="blog.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg bg-white shadow-sm py-3">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center gap-2 fw-bold" href="#">
+                <i class="ri-flight-takeoff-fill logo-mark"></i>
+                True<span style="color:green">Review</span>
+            </a>
+
+            <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="nav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#">Reviews</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Companies</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Categories</a></li>
+                    <li class="nav-item"><a class="nav-link text-primary fw-bold" href="#">Home</a></li>
+                    <li class="nav-item"><a class="btn btn-primary btn-sm ms-2" href="signup.html">Sign Up</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+
+    <!-- HERO -->
+    <header class="blog-header d-flex align-items-center">
+        <div class="overlay"></div>
+        <div class="container content text-dark">
+            <h1 class="display-4 fw-bold">TrueReview Insights & Stories</h1>
+            <p class="lead">Read expert tips, industry insights, and real stories about trusted brands.</p>
+        </div>
+    </header>
+
+
+    <!-- MAIN CONTENT -->
+    <div class="container my-5">
+        <div class="row">
+
+            <!-- LEFT SECTION -->
+            <div class="col-lg-8">
+
+                <!-- SEARCH + FILTER -->
+                <div class="card p-3 mb-4 shadow-sm">
+                    <div class="row g-2">
+                        <div class="col-md-8">
+                            <input type="text" class="form-control" placeholder="Search blog articles...">
+                        </div>
+                        <div class="col-md-4">
+                            <select class="form-select">
+                                <option selected>Filter by Category</option>
+                                <option>Online Shopping</option>
+                                <option>Banking</option>
+                                <option>Telecom</option>
+                                <option>Scam Alerts</option>
+                                <option>Guides</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- BLOG POST 1 -->
+                <div class="card blog-card mb-4 shadow-sm">
+                    <img src="https://images.unsplash.com/photo-1486312338219-ce68d2c6f44d" class="card-img-top">
+                    <div class="card-body">
+                        <h4 class="card-title">How to Identify a Legit Company Before You Buy</h4>
+                        <p class="text-muted small">By TrueReview Team • Nov 2025</p>
+                        <p>Online scams are increasing fast. Before trusting any online vendor, here are the major signs
+                            you should look out for to verify if a business is legit…</p>
+                        <a href="#" class="btn btn-outline-primary btn-sm">Read More</a>
+                    </div>
+                </div>
+
+                <!-- BLOG POST 2 -->
+                <div class="card blog-card mb-4 shadow-sm">
+                    <img src="https://images.unsplash.com/photo-1556742400-b5f70a1bbf85" class="card-img-top">
+                    <div class="card-body">
+                        <h4 class="card-title">Top 5 Banks Nigerians Trust in 2025</h4>
+                        <p class="text-muted small">By TrueReview Research • Nov 2025</p>
+                        <p>Discover the most reliable Nigerian banks based on user ratings, customer support quality,
+                            digital banking services, and safety standards…</p>
+                        <a href="#" class="btn btn-outline-primary btn-sm">Read More</a>
+                    </div>
+                </div>
+
+                <!-- BLOG POST 3 -->
+                <div class="card blog-card mb-4 shadow-sm">
+                    <img src="https://images.unsplash.com/photo-1599058918144-1c112a2b765d" class="card-img-top">
+                    <div class="card-body">
+                        <h4 class="card-title">How to Spot Fake Product Reviews</h4>
+                        <p class="text-muted small">By TrueReview Editors • Nov 2025</p>
+                        <p>Fake reviews deceive millions of people every day. Here are practical ways to detect
+                            misleading or paid reviews using simple tricks…</p>
+                        <a href="#" class="btn btn-outline-primary btn-sm">Read More</a>
+                    </div>
+                </div>
+
+                <!-- PAGINATION -->
+                <nav>
+                    <ul class="pagination justify-content-center">
+                        <li class="page-item disabled"><a class="page-link">Previous</a></li>
+                        <li class="page-item active"><a class="page-link">1</a></li>
+                        <li class="page-item"><a class="page-link">2</a></li>
+                        <li class="page-item"><a class="page-link">3</a></li>
+                        <li class="page-item"><a class="page-link">Next</a></li>
+                    </ul>
+                </nav>
+
+            </div>
+
+            <!-- RIGHT SIDEBAR -->
+            <div class="col-lg-4">
+
+                <!-- TRENDING POSTS -->
+                <div class="card shadow-sm p-3 mb-4">
+                    <h5 class="fw-bold">🔥 Trending Now</h5>
+                    <hr>
+                    <ul class="list-unstyled">
+                        <li class="mb-3">
+                            <a href="#" class="fw-semibold">Why Nigerians Prefer Online Reviews Before Buying</a>
+                        </li>
+                        <li class="mb-3">
+                            <a href="#" class="fw-semibold">Top 10 Most Trusted Online Stores in 2025</a>
+                        </li>
+                        <li class="mb-3">
+                            <a href="#" class="fw-semibold">How to Avoid Fake Loan Apps</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- CATEGORIES -->
+                <div class="card shadow-sm p-3">
+                    <h5 class="fw-bold">📂 Blog Categories</h5>
+                    <hr>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="#">Scam Alerts</a></li>
+                        <li class="mb-2"><a href="#">Company Reviews</a></li>
+                        <li class="mb-2"><a href="#">Telecom</a></li>
+                        <li class="mb-2"><a href="#">Finance & Banking</a></li>
+                        <li class="mb-2"><a href="#">Shopping Guides</a></li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+
+    <!-- FOOTER -->
+    <footer class="bg-dark text-white py-4 mt-5">
+        <div class="container text-center">
+            <p class="mb-0">&copy; 2025 TrueReview. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

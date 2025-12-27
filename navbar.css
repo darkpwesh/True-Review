@@ -1,0 +1,48 @@
+.mynavbar {
+    background-color: black;
+}
+
+.mynavbar .navbar-brand,
+.mynavbar .navbar-nav li a {
+    color: white;
+}
+.mynavbar .dropdown .dropdown-menu li a{
+    color: black;
+}
+.hero{
+ margin-top: 5%;
+}
+
+.hero h1{
+    margin-top: 2%;
+    margin-bottom: 5%;
+}
+.hero .get{
+    text-decoration: none;
+    background-color: #190710;
+    color: white;
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-size: 10px;
+}
+.hero .explore{
+    text-decoration: none;
+    border: 2px solid #190710;
+    padding: 5px 15px;
+    font-size: 10px;
+    margin-left: 20px;
+    color: #190710;
+    border-radius: 20px;
+    transition: 3s;
+}
+
+.hero .get:hover{
+    background-color: transparent;
+    color: #190710;
+    border: 2px solid #190710;
+}
+
+.hero .exolore:hover{
+    background-color: #190710;
+    color: white;
+}

@@ -1,0 +1,80 @@
+/* HERO SECTION */
+.blog-header {
+    height: 60vh;
+    background: url('https://images.unsplash.com/photo-1522199710521-72d69614c702') center/cover no-repeat;
+    position: relative;
+    border-bottom: 4px solid #0d6efd;
+}
+
+.blog-header .overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.55);
+}
+
+.navbar-brand .logo-mark {
+    color: var(--brand-green);
+    font-size: 1.8rem;
+    animation: floatLogo 4s ease-in-out infinite alternate;
+    transition: transform 0.4s ease, color 0.3s ease;
+}
+
+.navbar-brand:hover .logo-mark {
+    transform: translateY(-4px) translateX(3px) rotate(-10deg);
+    color: #ffcc33;
+}
+
+@keyframes floatLogo {
+    0% {
+        transform: translateY(0px);
+    }
+
+    100% {
+        transform: translateY(-4px);
+    }
+}
+
+.blog-header .content {
+    position: relative;
+    z-index: 2;
+}
+
+/* BLOG CARDS */
+.blog-card {
+    border-radius: 14px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+.blog-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.15);
+}
+
+/* NAVBAR */
+.nav-link {
+    color: #333 !important;
+    font-weight: 500;
+}
+
+.nav-link:hover {
+    color: #0d6efd !important;
+}
+
+/* SIDEBAR */
+.card ul li a {
+    text-decoration: none;
+    color: #0d6efd;
+}
+
+.card ul li a:hover {
+    text-decoration: underline;
+}
+
+/* FOOTER */
+footer {
+    font-size: 0.9rem;
+}
